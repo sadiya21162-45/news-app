@@ -1,0 +1,68 @@
+.ad-section {
+  background: linear-gradient(135deg, #ff5722 0%, #ff9800 100%);
+  border-radius: 15px;
+  padding: 30px;
+  margin: 50px 0;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ad-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  z-index: 2;
+  position: relative;
+}
+
+.celebrities {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  z-index: 2;
+  position: relative;
+}
+
+.celebrity {
+  text-align: center;
+  animation: float 4s ease-in-out infinite;
+}
+
+.celebrity img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.celebrity h4 {
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.ad-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+  transform: rotate(30deg);
+}
+
+@media (max-width: 768px) {
+  .celebrities {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .ad-title {
+    font-size: 1.5rem;
+  }
+}
